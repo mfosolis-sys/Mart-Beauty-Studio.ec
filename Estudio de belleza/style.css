@@ -1,0 +1,306 @@
+/* ================= GENERAL ================= */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:'Montserrat',sans-serif;
+    background:linear-gradient(180deg,#fff9fb,#ffeef4);
+    color:#444;
+}
+
+/* ================= NAVBAR ================= */
+
+header{
+    position:fixed;
+    width:100%;
+    top:0;
+    z-index:1000;
+    background:rgba(0,0,0,.88);
+    backdrop-filter:blur(10px);
+    box-shadow:0 5px 20px rgba(0,0,0,.2);
+}
+
+.navbar{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 8%;
+}
+
+.logo{
+    color:white;
+    font-size:34px;
+    font-family:'Playfair Display',serif;
+}
+
+.logo span{
+    color:#ffb7d5;
+    font-size:15px;
+}
+
+.menu{
+    display:flex;
+    gap:40px;
+    list-style:none;
+}
+
+.menu a{
+    color:white;
+    text-decoration:none;
+    transition:.3s;
+    position:relative;
+}
+
+.menu a::after{
+    content:"";
+    position:absolute;
+    left:0;
+    bottom:-5px;
+    width:0;
+    height:2px;
+    background:#ffb7d5;
+    transition:.3s;
+}
+
+.menu a:hover::after{
+    width:100%;
+}
+
+.menu a:hover{
+    color:#ffb7d5;
+}
+
+/* ================= HERO ================= */
+
+.hero{
+    height:100vh;
+    background:
+    linear-gradient(rgba(0,0,0,.25),rgba(0,0,0,.25)),
+    url("https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9");
+    background-size:cover;
+    background-position:center;
+    display:flex;
+    align-items:center;
+    padding-left:10%;
+}
+
+.hero-text{
+    background:rgba(255,255,255,.82);
+    backdrop-filter:blur(8px);
+    padding:50px;
+    border-radius:30px;
+    max-width:650px;
+    box-shadow:0 20px 50px rgba(0,0,0,.2);
+}
+
+.hero h1{
+    font-family:'Playfair Display',serif;
+    font-size:60px;
+    color:#222;
+}
+
+.hero p{
+    margin:25px 0;
+    font-size:18px;
+    line-height:1.8;
+}
+
+/* ================= BOTON ================= */
+
+.btn{
+    display:inline-block;
+    background:linear-gradient(45deg,#000,#444);
+    color:white;
+    padding:16px 45px;
+    border-radius:40px;
+    text-decoration:none;
+    transition:.35s;
+    box-shadow:0 10px 25px rgba(0,0,0,.25);
+}
+
+.btn:hover{
+    transform:translateY(-5px);
+    background:linear-gradient(45deg,#f49ec2,#d86d9d);
+}
+
+/* ================= ABOUT ================= */
+
+.about{
+    display:flex;
+    gap:70px;
+    padding:120px 10%;
+    align-items:center;
+}
+
+.imagen-about img{
+    width:460px;
+    border-radius:30px;
+    transition:.5s;
+    box-shadow:0 15px 35px rgba(0,0,0,.18);
+}
+
+.imagen-about img:hover{
+    transform:scale(1.04);
+}
+
+.titulo,
+.texto-about h2{
+    font-family:'Playfair Display',serif;
+    font-size:46px;
+    margin-bottom:25px;
+}
+
+.texto-about p{
+    line-height:2;
+    color:#555;
+}
+
+/* ================= SERVICIOS ================= */
+
+#servicios{
+    padding:100px 10%;
+}
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:30px;
+}
+
+.card{
+    background:rgba(255,255,255,.6);
+    backdrop-filter:blur(12px);
+    border-radius:30px;
+    padding:45px 25px;
+    border:1px solid rgba(255,255,255,.7);
+    box-shadow:0 10px 30px rgba(0,0,0,.08);
+    transition:.4s;
+}
+
+.card:hover{
+    transform:translateY(-15px);
+    box-shadow:0 20px 40px rgba(0,0,0,.18);
+}
+
+.card h3{
+    margin-bottom:20px;
+    font-family:'Playfair Display',serif;
+}
+
+/* ================= GALERIA ================= */
+
+.galeria{
+    padding:100px 10%;
+}
+
+.imagenes{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:30px;
+}
+
+.imagenes img{
+    width:100%;
+    height:360px;
+    object-fit:cover;
+    border-radius:25px;
+    transition:.45s;
+    box-shadow:0 10px 30px rgba(0,0,0,.15);
+}
+
+.imagenes img:hover{
+    transform:scale(1.08);
+    box-shadow:0 20px 40px rgba(0,0,0,.25);
+}
+
+/* ================= CONTACTO ================= */
+
+.contacto{
+    padding:110px;
+    background:linear-gradient(135deg,#111,#333);
+    color:white;
+}
+
+.contacto h2{
+    font-size:48px;
+    margin-bottom:20px;
+    font-family:'Playfair Display',serif;
+}
+
+.contacto button{
+    margin-top:30px;
+    background:linear-gradient(45deg,#ffb7d5,#ff7fb5);
+    border:none;
+    padding:16px 45px;
+    border-radius:35px;
+    cursor:pointer;
+    font-weight:bold;
+    transition:.35s;
+}
+
+.contacto button:hover{
+    transform:translateY(-5px);
+    background:white;
+}
+
+/* ================= FOOTER ================= */
+
+footer{
+    background:#111;
+    color:white;
+    padding:35px;
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media(max-width:900px){
+
+.menu{
+    display:none;
+}
+
+.btn-menu{
+    display:block;
+    background:none;
+    border:none;
+    color:white;
+    font-size:28px;
+}
+
+.about{
+    flex-direction:column;
+}
+
+.cards{
+    grid-template-columns:1fr;
+}
+
+.imagen-about img{
+    width:100%;
+}
+
+.imagenes{
+    grid-template-columns:1fr;
+}
+
+.hero{
+    padding:20px;
+}
+
+.hero-text{
+    padding:30px;
+}
+
+.hero h1{
+    font-size:38px;
+}
+
+}
